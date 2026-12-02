@@ -1,0 +1,4 @@
+numpy
+opencv-python
+mediapipe
+pynput  # optionnel (REMOTE_BACKEND='pynput')
