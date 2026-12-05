@@ -1,0 +1,67 @@
+{
+  "camera": {
+    "source": "0",
+    "width": 640,
+    "height": 480,
+    "mirror": false,
+    "autostart": true
+  },
+  "detection": {
+    "method": "skin",
+    "cr_min": 135,
+    "cr_max": 173,
+    "cb_min": 77,
+    "cb_max": 127,
+    "y_min": 40,
+    "h_min": 40,
+    "h_max": 85,
+    "s_min": 80,
+    "v_min": 60,
+    "downscale": 4,
+    "morph_radius": 1,
+    "min_area_ratio": 0.002,
+    "max_area_ratio": 0.4,
+    "pointer_mode": "centroid",
+    "restrict_to_board": true,
+    "confirm_frames": 2,
+    "hold_frames": 6,
+    "filter_min_cutoff": 1.2,
+    "filter_beta": 0.02
+  },
+  "remote": {
+    "next": [
+      {
+        "key": 16777239,
+        "scan": 0,
+        "vk": 0,
+        "name": "Page Down"
+      },
+      {
+        "key": 16777236,
+        "scan": 0,
+        "vk": 0,
+        "name": "Right"
+      }
+    ],
+    "previous": [
+      {
+        "key": 16777238,
+        "scan": 0,
+        "vk": 0,
+        "name": "Page Up"
+      },
+      {
+        "key": 16777234,
+        "scan": 0,
+        "vk": 0,
+        "name": "Left"
+      }
+    ]
+  },
+  "mouse_simulates_remote": true,
+  "board_cm": [
+    200.0,
+    120.0
+  ],
+  "images": []
+}

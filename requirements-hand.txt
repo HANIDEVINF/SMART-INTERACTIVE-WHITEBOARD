@@ -1,0 +1,6 @@
+# Hand-tracking module (core/hand_tracking), in addition to requirements.txt.
+# Since 0.10.30 the Windows wheels are "py3-none-win_amd64": not tied to one
+# Python version. Tested with mediapipe 1.3.0 (Python 3.13). The module only
+# uses the MediaPipe "Tasks" API (1.3.0 no longer has mp.solutions).
+# MediaPipe installs opencv-contrib-python (it provides cv2 like opencv-python).
+mediapipe>=0.10.30

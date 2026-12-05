@@ -1,0 +1,62 @@
+{
+  "camera": {
+    "source": "0",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "mirror": true,
+    "backend": "auto"
+  },
+  "detector": {
+    "model_path": "",
+    "max_hands": 2,
+    "min_detection_confidence": 0.6,
+    "min_presence_confidence": 0.6,
+    "min_tracking_confidence": 0.5,
+    "use_gpu": false,
+    "enhance_low_light": false,
+    "clahe_clip": 2.0
+  },
+  "validation": {
+    "min_handedness_score": 0.55,
+    "anatomy_check": true,
+    "min_hand_size_px": 12.0,
+    "face_check": true,
+    "face_model_path": "",
+    "face_min_confidence": 0.5,
+    "face_every_n_frames": 3,
+    "face_overlap": 0.5,
+    "near_face_min_score": 0.8
+  },
+  "gesture": {
+    "extended_above": 0.6,
+    "folded_below": 0.4,
+    "straight_bend_deg": 45.0,
+    "folded_bend_deg": 120.0,
+    "thumb_straight_bend_deg": 35.0,
+    "thumb_folded_bend_deg": 85.0,
+    "min_hand_size_px": 28.0,
+    "window": 5,
+    "min_votes": 3,
+    "hold_ms": 400.0
+  },
+  "tracking": {
+    "confirm_frames": 2,
+    "hold_frames": 6,
+    "max_match_distance": 0.25,
+    "palm_min_cutoff": 1.0,
+    "palm_beta": 0.015,
+    "tip_min_cutoff": 1.5,
+    "tip_beta": 0.02,
+    "primary_hand": "any"
+  },
+  "display": {
+    "draw_landmarks": true,
+    "draw_bbox": true,
+    "draw_faces": true,
+    "draw_rejected": true,
+    "draw_trail": true,
+    "trail_length": 32,
+    "window_name": "Hand tracking - SMART BOARD"
+  }
+}
