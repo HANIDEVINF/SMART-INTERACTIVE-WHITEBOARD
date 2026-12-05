@@ -1,0 +1,10 @@
+{
+  "rtsp": "rtsp://192.168.1.4:8080/h264_ulaw.sdp",
+  "webcam": "0",
+  "peau": null,
+  "touche_clic_gauche": 16777239,
+  "touche_clic_droit": 16777238,
+  "dwell_s": 1.0,
+  "dwell_actif": true,
+  "miroir": true
+}
