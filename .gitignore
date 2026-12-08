@@ -1,0 +1,6 @@
+# local settings may contain the IP camera password
+config/settings.json
+__pycache__/
+*.pyc
+camera_check.png
+laser_snaps/
